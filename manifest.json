@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "AI Sidebar",
+  "version": "1.0.0",
+  "description": "AI чат-ассистенты в боковой панели: Copilot, Qwen, ChatGPT",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://copilot.microsoft.com/*",
+    "https://chat.qwen.ai/*",
+    "https://chatgpt.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "iframe_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "action": {
+    "default_title": "AI Sidebar",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

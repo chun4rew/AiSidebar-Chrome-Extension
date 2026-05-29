@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Sidebar</title>
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <div class="tab-bar">
+    <button class="tab active" data-tab="chatgpt" title="ChatGPT">
+      <span class="tab-label">ChatGPT</span>
+    </button>
+    <button class="tab" data-tab="copilot" title="Microsoft Copilot">
+      <span class="tab-label">Copilot</span>
+    </button>
+    <button class="tab" data-tab="qwen" title="Qwen">
+      <span class="tab-label">Qwen</span>
+    </button>
+  </div>
+
+  <div class="tab-content">
+    <iframe
+      id="iframe-copilot"
+      src="https://copilot.microsoft.com/"
+      allow="clipboard-read; clipboard-write; microphone"
+      class="active"
+    ></iframe>
+    <iframe
+      id="iframe-qwen"
+      src="https://chat.qwen.ai/"
+      allow="clipboard-read; clipboard-write; microphone"
+    ></iframe>
+    <iframe
+      id="iframe-chatgpt"
+      src="https://chatgpt.com/"
+      allow="clipboard-read; clipboard-write; microphone"
+    ></iframe>
+  </div>
+
+  <script src="sidebar.js"></script>
+</body>
+</html>
